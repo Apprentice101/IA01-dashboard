@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-03",
-  "updatedAt": "2026-12-03T03:20:16.788Z",
-  "exportedAt": "2026-12-03T03:23:58.719Z",
+  "dataAsOf": "2026-12-09",
+  "updatedAt": "2026-12-09T17:32:52.077Z",
+  "exportedAt": "2026-12-09T17:39:10.178Z",
   "districtCode": "ia-01",
   "data": {
     "DISTRICT": {
@@ -1527,17 +1527,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-03-ia01-auto",
-      "startedAt": "2026-12-03T03:20:11.719Z",
-      "completedAt": "2026-12-03T03:20:16.788Z",
+      "id": "run-2026-12-09-ia01-auto",
+      "startedAt": "2026-12-09T17:32:44.432Z",
+      "completedAt": "2026-12-09T17:32:52.077Z",
       "triggerType": "scheduled",
       "sourcesChecked": 24,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-03 for IA-01. Sources checked: 24. LLM verifications: 26. No changes detected; all sources verified unchanged."
+      "summary": "Automated refresh completed 2026-12-09 for IA-01. Sources checked: 24. LLM verifications: 26. No changes detected; all sources verified unchanged."
     },
-    "NEXT_REFRESH_AT": "2026-12-10T03:20:16.788Z",
+    "NEXT_REFRESH_AT": "2026-12-16T17:32:52.077Z",
     "WEEKLY_REPORT": {
       "id": "wr-ia01-2026-w25",
       "periodStart": "2026-06-11",
